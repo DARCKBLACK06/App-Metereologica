@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador Geografico Profesional</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>🌍Localizador Geográfico Global🌍</h1>
+        <p>
+            Consumo de API OpenStreetMap con control de versiones integral.
+        </p>
+    </header>
+    <!-- Buscador -->
+    <main>
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Agrega un lugar(Ej. Lerma,Toluca,Japon,etc)">
+            <button id="search-btn">
+                Consultar API
+            </button>
+        </div>
+        <div id="weather-card" class="weather-card">
+            <p>
+                Introduce una ubicacion para desplegar la informacion geografica y climatologica.
+            </p>
+        </div>
+        <!-- mapa -->
+        <div id="map"></div>
+    </main>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</body>
+
+</html>
